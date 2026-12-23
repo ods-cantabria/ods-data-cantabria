@@ -20,10 +20,12 @@
             "type": "string",
             "constraints": {
               "enum": [
+                "Volumen de remesas enviadas al extranjero en proporción al PIB",
                 "Deuda bruta de las administraciones públicas autonómicas según el protocolo de déficit excesivo en proporción al PIB",
                 "Ingresos fiscales de las administraciones públicas autonómicas en proporción al PIB",
                 "Tasa de variación interanual del PIB real",
                 "Saldo fiscal de las administraciones públicas autonómicas en proporción al PIB",
+                "Tasa de desempleo",
                 "Tasa de variación interanual del índice de precios de consumo",
                 ""
               ]
@@ -37,6 +39,22 @@
               "enum": [
                 "España",
                 "Cantabria",
+                "ES100",
+                "ES101",
+                "ES102",
+                "ES103",
+                "ES104",
+                "ES105",
+                "ES106",
+                "ES107",
+                "ES108",
+                "ES109",
+                "ES94",
+                "ES95",
+                "ES96",
+                "ES97",
+                "ES98",
+                "ES99",
                 ""
               ]
             },
